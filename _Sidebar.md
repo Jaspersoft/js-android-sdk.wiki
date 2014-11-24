@@ -1,2 +1,2 @@
-* [On the edge](On the edge)
+* [Home](Home)
 * [API JavaDocs reference page](API JavaDocs reference page)
