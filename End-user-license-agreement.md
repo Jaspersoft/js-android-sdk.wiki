@@ -1,4 +1,4 @@
-﻿END USER LICENSE AGREEMENT
+
 
 If you have another valid, signed agreement with Licensor or a Licensor authorized reseller which applies to the specific Licensor Software, Software Services, Maintenance or Consulting Services you are downloading, accessing or otherwise receiving, that other agreement shall control; otherwise by using, downloading, installing, copying, or accessing Licensor Software, Software Services, Maintenance or Consulting Services, or by clicking on “I accept” on or adjacent to the screen where these Terms may be displayed, you hereby agree to be bound by and accept these Terms.   These Terms shall also apply to any Maintenance or Consulting Services you later acquire from Licensor relating to the Licensor Software or Software Services. 
 
