@@ -15,3 +15,5 @@
 [API Documentation (1.9.3)](http://jaspersoft.github.io/js-android-sdk/1.9.3/)
 ***
 [API Documentation (1.10)](http://jaspersoft.github.io/js-android-sdk/1.10/)
+***
+[API Documentation (2.3)](http://jaspersoft.github.io/js-android-sdk/2.3/)
