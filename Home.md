@@ -27,42 +27,6 @@ buildscript {
 }
 dependencies {
     // Dependency on Java Client that is the only one responsible for consuming REST endpoints
-    compile 'com.jaspersoft.android.sdk:js-android-sdk-client:1.9'
-}
-```
-
-### Optional Javadocs from IDE
-The most convenient way to add Javadoc support in IDE is by using plugin `aarLinkSources`([source](https://github.com/xujiaao/AARLinkSources)).
-
-
-```groovy
-buildscript {
-    repositories {
-        jcenter()
-        maven { url 'https://raw.github.com/xujiaao/mvn-repository/master/releases' }
-    }
-    dependencies {
-       classpath 'com.github.xujiaao:aarLinkSources:1.0.0'
-    }
-}
-
-dependencies {
-    caarLinkSources "com.jaspersoft.android.sdk:js-android-sdk-client:1.9:sources@jar"
-}
-```
-
-### Optional dependency on UI module
-In regard to UI module we are not going to support it anymore. Though you can still apply dependency if need.
-```groovy
-buildscript {
-    repositories {
-        jcenter()
-        maven { url 'https://raw.github.com/xujiaao/mvn-repository/master/releases' }
-    }
-}
-dependencies {
-    // Some UI components which are the part of JasperSoft for Android app
-    // It is not that useful for dev needs though someone can utilize some branding assets
-    compile 'com.jaspersoft.android.sdk:js-android-sdk-ui:1.9'
+    compile 'com.jaspersoft.android.sdk:js-android-sdk-client:2.5'
 }
 ```
